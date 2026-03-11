@@ -57,7 +57,7 @@ private static void realizarJogada(char jogadorAtual) {
         int posicao = ENTRADA.nextInt();
 
         if (!posicaoDentroDoIntervalo(posicao)) {
-            IO.println("Posição fora do intervalo. Use valores entre1 e9.");
+            IO.println("Posição fora do intervalo. Use valores entre 1 e 9.");
             continue;
         }
 
